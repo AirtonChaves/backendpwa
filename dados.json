@@ -1,0 +1,111 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Arroz 5kg",
+      "preco": 25.9,
+      "estoque": 50
+    },
+    {
+      "id": 2,
+      "nome": "Feijão 1kg",
+      "preco": 8.5,
+      "estoque": 40
+    },
+    {
+      "id": 3,
+      "nome": "Açúcar 1kg",
+      "preco": 5.9,
+      "estoque": 27
+    },
+    {
+      "id": 4,
+      "nome": "Café 500g",
+      "preco": 12.9,
+      "estoque": 25
+    },
+    {
+      "id": 5,
+      "nome": "Leite 1L",
+      "preco": 4.9,
+      "estoque": 60
+    },
+    {
+      "id": 6,
+      "nome": "morango do noredeste",
+      "preco": 300.0,
+      "estoque": 6
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nome": "Maria Silva",
+      "telefone": "(11) 99999-1111",
+      "limite": 100,
+      "divida": 0
+    },
+    {
+      "id": 2,
+      "nome": "José Santos",
+      "telefone": "(11) 99999-2222",
+      "limite": 50,
+      "divida": 0
+    },
+    {
+      "id": 3,
+      "nome": "Ana Paula",
+      "telefone": "(11) 99999-3333",
+      "limite": 150,
+      "divida": 0
+    },
+    {
+      "id": 4,
+      "nome": "amilton",
+      "telefone": "32342423",
+      "limite": 500.0,
+      "divida": 50.0
+    },
+    {
+      "id": 5,
+      "nome": "sonny",
+      "telefone": "56667766",
+      "limite": 210.0,
+      "divida": 30.0
+    }
+  ],
+  "vendas": [
+    {
+      "id": 1,
+      "data": "2026-03-26T22:21:04.457677",
+      "cliente_id": 4,
+      "cliente_nome": "amilton",
+      "total": 300.0,
+      "tipo": "fiado",
+      "itens": [
+        {
+          "produto_id": 6,
+          "nome": "morango do noredeste",
+          "preco": 300.0,
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "data": "2026-03-26T22:26:08.965166",
+      "cliente_id": 5,
+      "cliente_nome": "sonny",
+      "total": 17.700000000000003,
+      "tipo": "avista",
+      "itens": [
+        {
+          "produto_id": 3,
+          "nome": "Açúcar 1kg",
+          "preco": 5.9,
+          "quantidade": 3
+        }
+      ]
+    }
+  ]
+}
